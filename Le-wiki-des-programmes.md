@@ -1,1 +1,1 @@
-C'est le pied de page du wiki des programmes
+Vous êtes bien... perdu sur le Wiki des programmes de collegelespins 
